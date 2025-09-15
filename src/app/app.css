@@ -1,0 +1,81 @@
+/* Estilos para o corpo da página */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Estilos para o contêiner principal */
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Estilos para o título */
+h1 {
+  color: #007bff;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+
+h3 {
+  margin-top: 30px;
+  color: #555;
+  font-size: 1.2em;
+}
+
+/* Estilos para o campo de entrada (input) */
+input[type="text"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1em;
+  transition: border-color 0.3s ease-in-out;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Estilos para os rótulos */
+label {
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #666;
+  text-align: left;
+  display: block;
+}
+
+/* Estilos para as linhas divisórias */
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #eee;
+  margin: 30px 0;
+}
+
+/* Estilos para os parágrafos de resultado */
+p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  text-align: left;
+}
+
+p strong {
+  color: #007bff;
+}
